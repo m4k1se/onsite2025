@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python vehicle_dynamics.py:*)",
+      "Bash(conda activate:*)",
+      "Bash(where:*)",
+      "Bash(dir C:UsersMIminiconda3envsonsitepython.exe)",
+      "Bash(D:/miniconda3/envs/onsite/python.exe:*)",
+      "Bash(dir:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
